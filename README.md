@@ -15,6 +15,7 @@ Flutter developer from Cairo, Egypt. I build production mobile apps and contribu
 | [Monumento](https://github.com/AOSSIE-Org/Monumento) | Social app for discovering monuments, with personalized itineraries (GSoC 2025) |
 | [NeuroTrack](https://github.com/AOSSIE-Org/NeuroTrack) | Patient & therapist apps for therapy tracking, Flutter + Supabase (maintainer) |
 | [ACE](https://github.com/kareemabdeen/ACE-Showcase) | Real estate marketplace for owners, buyers and brokers in Egypt, Flutter + real-time chat (showcase) |
+| [We Care](https://github.com/kareemabdeen/we-care-systems-platforms) | Personal health record app: 38 medical modules, online doctor consultations, real-time chat (showcase) |
 | [Quake Vision](https://github.com/kareemabdeen/Nasa-Space-apps-Winners-2024) | 3D seismic data explorer for Earth, Mars and the Moon (NASA Space Apps winner) |
 | [E-commerce app](https://github.com/kareemabdeen/E-commerce-application) | Full shopping app in Flutter |
 
